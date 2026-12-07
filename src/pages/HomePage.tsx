@@ -21,7 +21,7 @@ export default function HomePage() {
             "Warmes Brot",
             "Täglich Frisch"
           ]}
-          imageSrc="https://img.b2bpic.net/free-photo/delicious-meat-shish-kebabs-served-table_23-2147852337.jpg"
+          imageSrc="https://img.b2bpic.net/free-photo/delicious-meat-shish-kebabs-served-table_23-2147852337.jpg?_wi=1"
           imageAlt="delicious meat shish kebabs"
           cta={{
             text: "Speisekarte",
@@ -36,7 +36,7 @@ export default function HomePage() {
             {
               title: "Gegrilltes Fleisch",
               description: "Saftiges Fleisch vom Grill, serviert mit frischen Gewürzen und Beilagen.",
-              imageSrc: "https://img.b2bpic.net/free-photo/delicious-meat-shish-kebabs-served-table_23-2147852337.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/delicious-meat-shish-kebabs-served-table_23-2147852337.jpg?_wi=2",
               imageAlt: "delicious meat shish kebabs"
             },
             {
