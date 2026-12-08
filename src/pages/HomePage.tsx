@@ -22,7 +22,7 @@ export default function HomePage() {
             "Warmes Brot",
             "Täglich Frisch"
           ]}
-          imageSrc="https://storage.googleapis.com/webild/users/user_3MZanlG94AIyna37dBtEWiw9mWS/uploaded-1796767959799-ljzyd72q.jpg"
+          imageSrc="https://storage.googleapis.com/webild/users/user_3MZanlG94AIyna37dBtEWiw9mWS/uploaded-1796767959799-ljzyd72q.jpg?_wi=1"
           imageAlt="Authentische türkische Pide im Ikram Restaurant Perg"
           cta={{
             text: "Speisekarte",
@@ -37,7 +37,7 @@ export default function HomePage() {
             {
               title: "Frische Pide",
               description: "Knusprige Pide frisch aus dem Holzofen mit feinem Hackfleisch und Kräutern.",
-              imageSrc: "https://storage.googleapis.com/webild/users/user_3MZanlG94AIyna37dBtEWiw9mWS/uploaded-1796767959799-ljzyd72q.jpg",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3MZanlG94AIyna37dBtEWiw9mWS/uploaded-1796767959799-ljzyd72q.jpg?_wi=2",
               imageAlt: "Authentische türkische Pide"
             },
             {
@@ -65,7 +65,7 @@ export default function HomePage() {
               imageAlt: "Ofenfrisches Fladenbrot"
             }
           ]}
-          imageSrc="https://storage.googleapis.com/webild/users/user_3MZanlG94AIyna37dBtEWiw9mWS/uploaded-1796767959799-ljzyd72q.jpg"
+          imageSrc="https://storage.googleapis.com/webild/users/user_3MZanlG94AIyna37dBtEWiw9mWS/uploaded-1796767959799-ljzyd72q.jpg?_wi=3"
           imageAlt="Ikram Restaurant Perg Spezialitäten"
           cta={{
             text: "Speisekarte",
