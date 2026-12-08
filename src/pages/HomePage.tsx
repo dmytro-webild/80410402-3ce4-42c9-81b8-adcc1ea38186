@@ -2,6 +2,7 @@ import HeroArchPoster from "@/components/sections/hero/HeroArchPoster";
 import ServicesNightList from "@/components/sections/features/ServicesNightList";
 import StatementPlusConcept from "@/components/sections/statement/StatementPlusConcept";
 import SpeisekarteMenu from "@/components/sections/pricing/SpeisekarteMenu";
+import FoodGallery from "@/components/sections/gallery/FoodGallery";
 import TestimonialPhotoQuote from "@/components/sections/testimonial/TestimonialPhotoQuote";
 import FaqPlusAccordion from "@/components/sections/faq/FaqPlusAccordion";
 import ContactPlumForm from "@/components/sections/contact/ContactPlumForm";
@@ -21,8 +22,8 @@ export default function HomePage() {
             "Warmes Brot",
             "Täglich Frisch"
           ]}
-          imageSrc="https://img.b2bpic.net/free-photo/delicious-meat-shish-kebabs-served-table_23-2147852337.jpg?_wi=1"
-          imageAlt="delicious meat shish kebabs"
+          imageSrc="https://storage.googleapis.com/webild/users/user_3MZanlG94AIyna37dBtEWiw9mWS/uploaded-1796767959799-ljzyd72q.jpg"
+          imageAlt="Authentische türkische Pide im Ikram Restaurant Perg"
           cta={{
             text: "Speisekarte",
             href: "#speisekarte"
@@ -34,38 +35,38 @@ export default function HomePage() {
         <ServicesNightList
           items={[
             {
+              title: "Frische Pide",
+              description: "Knusprige Pide frisch aus dem Holzofen mit feinem Hackfleisch und Kräutern.",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3MZanlG94AIyna37dBtEWiw9mWS/uploaded-1796767959799-ljzyd72q.jpg",
+              imageAlt: "Authentische türkische Pide"
+            },
+            {
+              title: "Traditionelle Suppen",
+              description: "Mercimek, İşkembe und Kelle Paça täglich frisch gekocht und warm serviert.",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3MZanlG94AIyna37dBtEWiw9mWS/uploaded-1796767959800-s562gjky.jpg",
+              imageAlt: "Echte Türkische Suppenstation"
+            },
+            {
+              title: "Feine Desserts",
+              description: "Hausgemachte Törtchen mit Lotus, Pistazien, Himbeeren und edler Schokolade.",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3MZanlG94AIyna37dBtEWiw9mWS/uploaded-1796767959798-7wr6uxj5.jpg",
+              imageAlt: "Hausgemachte Dessert-Törtchen"
+            },
+            {
               title: "Gegrilltes Fleisch",
-              description: "Saftiges Fleisch vom Grill, serviert mit frischen Gewürzen und Beilagen.",
+              description: "Saftiges Fleisch vom Holzkohlegrill, serviert mit Reis und frischem Salat.",
               imageSrc: "https://img.b2bpic.net/free-photo/delicious-meat-shish-kebabs-served-table_23-2147852337.jpg?_wi=2",
-              imageAlt: "delicious meat shish kebabs"
+              imageAlt: "Gegrillter Shish Kebab Teller"
             },
             {
               title: "Frisches Brot",
               description: "Täglich im eigenen Ofen frisch gebacken und warm serviert.",
               imageSrc: "https://img.b2bpic.net/free-photo/pakistani-dish-arrangement-high-angle_23-2148825105.jpg",
-              imageAlt: "naan bread with hummus dip"
-            },
-            {
-              title: "Frische Salate",
-              description: "Knackige Zutaten, verfeinert mit edlem Olivenöl und Feta.",
-              imageSrc: "https://img.b2bpic.net/free-photo/top-view-salad-with-feta-cheese-cutting-board-with-olives-herbs_23-2148700463.jpg",
-              imageAlt: "greek salad with feta and olives"
-            },
-            {
-              title: "Köstlicher Kebap",
-              description: "Zartes Fleisch mit Reis und frisch gegrilltem Gemüse.",
-              imageSrc: "https://img.b2bpic.net/free-photo/lamb-kebab-rice-pepper-onion-tomato-side-view_140725-11282.jpg",
-              imageAlt: "lamb kebab with rice and vegetables"
-            },
-            {
-              title: "Traditionelle Speisen",
-              description: "Zubereitet nach traditionellen Rezepten für echten Genuss.",
-              imageSrc: "https://img.b2bpic.net/free-photo/close-up-appetizing-ramadan-meal_23-2151182424.jpg",
-              imageAlt: "appetizing meal arrangement"
+              imageAlt: "Ofenfrisches Fladenbrot"
             }
           ]}
-          imageSrc="https://img.b2bpic.net/free-photo/event-hall-wooden-table-with-rustic-chairs_114579-2233.jpg"
-          imageAlt="Event hall wooden table with rustic chairs"
+          imageSrc="https://storage.googleapis.com/webild/users/user_3MZanlG94AIyna37dBtEWiw9mWS/uploaded-1796767959799-ljzyd72q.jpg"
+          imageAlt="Ikram Restaurant Perg Spezialitäten"
           cta={{
             text: "Speisekarte",
             href: "#speisekarte"
@@ -86,6 +87,10 @@ export default function HomePage() {
           title="UNSERE SPEISEKARTE"
           script="genuss"
         />
+      </div>
+
+      <div id="food-gallery" data-webild-section="FoodGallery" data-webild-section-id="FoodGallery-1" data-section="food-gallery">
+        <FoodGallery />
       </div>
 
       <div id="testimonial" data-webild-section="TestimonialPhotoQuote" data-webild-section-id="TestimonialPhotoQuote-1" data-section="testimonial" data-scene>
