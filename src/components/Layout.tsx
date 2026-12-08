@@ -7,7 +7,7 @@ export default function Layout() {
     <div className="relative isolate min-h-svh flex flex-col bg-background text-foreground" data-button="solid" data-card="deep" data-pattern="none">
       <header data-webild-section="Header">
         <NavbarSealCorner
-          brand="Ikram Restaurant Halal"
+          brand="Ikram Restaurant"
           cta={{
             text: "Kontakt & Anfahrt",
             href: "#contact-plum-form"
@@ -19,7 +19,7 @@ export default function Layout() {
       </main>
       <footer data-webild-section="Footer" data-section="footer">
         <FooterPlumPhone
-          brand="Ikram Restaurant Halal"
+          brand="Ikram Restaurant"
           phone="0660 4310222"
           email="info@ikram-restaurant.at"
           address={[
@@ -31,16 +31,16 @@ export default function Layout() {
               title: "Restaurant",
               links: [
                 {
+                  text: "Speisekarte",
+                  href: "#speisekarte"
+                },
+                {
                   text: "Spezialitäten",
                   href: "#statement"
                 },
                 {
                   text: "Zubereitung",
                   href: "#services"
-                },
-                {
-                  text: "Angebote",
-                  href: "#pricing"
                 }
               ]
             },
@@ -75,7 +75,7 @@ export default function Layout() {
               ]
             }
           ]}
-          legal="© 2026 Ikram Restaurant Halal. Alle Rechte vorbehalten."
+          legal="© 2026 Ikram Restaurant. Alle Rechte vorbehalten."
           toTopText="Nach oben"
         />
       </footer>

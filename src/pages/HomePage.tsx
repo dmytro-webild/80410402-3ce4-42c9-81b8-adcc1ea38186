@@ -1,7 +1,7 @@
 import HeroArchPoster from "@/components/sections/hero/HeroArchPoster";
 import ServicesNightList from "@/components/sections/features/ServicesNightList";
 import StatementPlusConcept from "@/components/sections/statement/StatementPlusConcept";
-import PricingFramedSlider from "@/components/sections/pricing/PricingFramedSlider";
+import SpeisekarteMenu from "@/components/sections/pricing/SpeisekarteMenu";
 import TestimonialPhotoQuote from "@/components/sections/testimonial/TestimonialPhotoQuote";
 import FaqPlusAccordion from "@/components/sections/faq/FaqPlusAccordion";
 import ContactPlumForm from "@/components/sections/contact/ContactPlumForm";
@@ -11,9 +11,9 @@ export default function HomePage() {
     <>
       <div id="hero" data-webild-section="HeroArchPoster" data-webild-section-id="HeroArchPoster-1" data-section="hero" className="contents" data-scene>
         <HeroArchPoster
-          title="Ikram Halal"
+          title="IKRAM RESTAURANT"
           script="Perg"
-          labelLeft="Authentische Halal Küche"
+          labelLeft="Authentische Küche"
           labelRight="7 Tage Geöffnet"
           marquee={[
             "Frischer Kebap",
@@ -25,7 +25,7 @@ export default function HomePage() {
           imageAlt="delicious meat shish kebabs"
           cta={{
             text: "Speisekarte",
-            href: "#statement"
+            href: "#speisekarte"
           }}
         />
       </div>
@@ -53,22 +53,22 @@ export default function HomePage() {
             },
             {
               title: "Köstlicher Kebap",
-              description: "Zartes Halal-Fleisch mit Reis und frisch gegrilltem Gemüse.",
+              description: "Zartes Fleisch mit Reis und frisch gegrilltem Gemüse.",
               imageSrc: "https://img.b2bpic.net/free-photo/lamb-kebab-rice-pepper-onion-tomato-side-view_140725-11282.jpg",
               imageAlt: "lamb kebab with rice and vegetables"
             },
             {
-              title: "Halal Speisen",
-              description: "Zubereitet nach strengen Halal-Standards für echten Genuss.",
+              title: "Traditionelle Speisen",
+              description: "Zubereitet nach traditionellen Rezepten für echten Genuss.",
               imageSrc: "https://img.b2bpic.net/free-photo/close-up-appetizing-ramadan-meal_23-2151182424.jpg",
-              imageAlt: "appetizing ramadan meal arrangement"
+              imageAlt: "appetizing meal arrangement"
             }
           ]}
           imageSrc="https://img.b2bpic.net/free-photo/event-hall-wooden-table-with-rustic-chairs_114579-2233.jpg"
           imageAlt="Event hall wooden table with rustic chairs"
           cta={{
             text: "Speisekarte",
-            href: "#statement"
+            href: "#speisekarte"
           }}
         />
       </div>
@@ -76,83 +76,15 @@ export default function HomePage() {
       <div id="statement" data-webild-section="StatementPlusConcept" data-webild-section-id="StatementPlusConcept-1" data-section="statement">
         <StatementPlusConcept
           label="Unsere Küche"
-          title="Frisch zubereitete Halal Speisen und saftiger Grill vom Holzfeuer für jeden Geschmack."
-          description="Im Ikram Restaurant Halal in Perg erwarten Sie feine Kebab Teller, zartes Lamm und frisches Brot täglich ohne Ruhetag."
+          title="Frisch zubereitete Spezialitäten und saftiger Grill vom Holzfeuer für jeden Geschmack."
+          description="Im Ikram Restaurant in Perg erwarten Sie feine Kebab Teller, zartes Lamm und frisches Brot täglich ohne Ruhetag."
         />
       </div>
 
-      <div id="pricing" data-webild-section="PricingFramedSlider" data-webild-section-id="PricingFramedSlider-1" data-section="pricing">
-        <PricingFramedSlider
-          title="Unsere Menüs"
+      <div id="speisekarte" data-webild-section="SpeisekarteMenu" data-webild-section-id="SpeisekarteMenu-1" data-section="speisekarte">
+        <SpeisekarteMenu
+          title="UNSERE SPEISEKARTE"
           script="genuss"
-          items={[
-            {
-              name: "Kebab Teller",
-              price: "12,90 €",
-              period: "pro Portion",
-              description: "Frisch gegrilltes Halal-Fleisch mit duftendem Reis, frischem Salat und hausgemachter Sauce.",
-              specs: [
-                {
-                  label: "Fleisch",
-                  value: "100% Halal"
-                },
-                {
-                  label: "Beilage",
-                  value: "Reis & Salat"
-                }
-              ],
-              imageSrc: "https://img.b2bpic.net/free-photo/meat-lavash-salad-cucumber-top-view_141793-2775.jpg",
-              imageAlt: "Meat in lavash salad cucumber top view",
-              cta: {
-                text: "Tisch reservieren",
-                href: "#contact-plum-form"
-              }
-            },
-            {
-              name: "Grill Platte",
-              price: "24,90 €",
-              period: "für 2 Personen",
-              description: "Verschiedene gegrillte Fleischsorten, Kebab, gegrilltes Gemüse, warmes Brot und Saucen.",
-              specs: [
-                {
-                  label: "Fleisch",
-                  value: "100% Halal"
-                },
-                {
-                  label: "Beilage",
-                  value: "Brot & Salat"
-                }
-              ],
-              imageSrc: "https://img.b2bpic.net/free-photo/meat-sage-with-potatoes-bell-pepper-eggplant-cooked-charcoal-top-view_140725-7392.jpg",
-              imageAlt: "Meat sage with potatoes bell pepper and eggplant cooked on charcoal top view",
-              cta: {
-                text: "Tisch reservieren",
-                href: "#contact-plum-form"
-              }
-            },
-            {
-              name: "Chicken Kebab",
-              price: "11,50 €",
-              period: "pro Portion",
-              description: "Zart marinierte Hähnchenspieße vom Grill mit serviertem Jasminreis und knackigem Salat.",
-              specs: [
-                {
-                  label: "Fleisch",
-                  value: "100% Halal"
-                },
-                {
-                  label: "Beilage",
-                  value: "Reis & Salat"
-                }
-              ],
-              imageSrc: "https://img.b2bpic.net/free-photo/fried-creamy-chicken-mushroom-served-with-rice-garnished-with-cucumber_140725-2519.jpg",
-              imageAlt: "Fried creamy chicken and mushroom served with rice, garnished with cucumber",
-              cta: {
-                text: "Tisch reservieren",
-                href: "#contact-plum-form"
-              }
-            }
-          ]}
         />
       </div>
 
@@ -165,7 +97,7 @@ export default function HomePage() {
               role: "Stammgast aus Perg"
             },
             {
-              quote: "Frische Halal Speisen und sehr netter Service. Wir kommen immer wieder gerne nach Perg.",
+              quote: "Frische Speisen und sehr netter Service. Wir kommen immer wieder gerne nach Perg.",
               name: "Lena Hoffmann",
               role: "Besucherin aus Linz"
             }
@@ -179,7 +111,7 @@ export default function HomePage() {
         <FaqPlusAccordion
           title="Vor Ihrem Besuch"
           script="Häufige Fragen"
-          ariaLabel="Häufig gestellte Fragen zum Ikram Restaurant Halal"
+          ariaLabel="Häufig gestellte Fragen zum Ikram Restaurant"
           items={[
             {
               title: "WANN HAT DAS RESTAURANT GEÖFFNET?",
@@ -191,7 +123,7 @@ export default function HomePage() {
             },
             {
               title: "SIND ALLE SPEISEN HALAL-ZERTIFIZIERT?",
-              description: "Ja, alle servierten Gerichte im Ikram Restaurant Halal sind zu 100% Halal-zertifiziert und werden täglich frisch zubereitet."
+              description: "Ja, alle servierten Gerichte im Ikram Restaurant sind zu 100% Halal-zertifiziert und werden täglich frisch zubereitet."
             },
             {
               title: "GIBT ES VEGETARISCHE OPTIONEN?",
