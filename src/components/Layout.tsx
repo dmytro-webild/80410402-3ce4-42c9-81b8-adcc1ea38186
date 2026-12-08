@@ -35,6 +35,10 @@ export default function Layout() {
                   href: "#speisekarte"
                 },
                 {
+                  text: "Galerie & Speisen",
+                  href: "#food-gallery"
+                },
+                {
                   text: "Spezialitäten",
                   href: "#statement"
                 },
