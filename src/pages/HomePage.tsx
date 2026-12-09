@@ -55,7 +55,7 @@ export default function HomePage() {
             {
               title: "Çiğ Köfte & Frische",
               description: "Traditionell gewürzte Çiğ Köfte Röllchen serviert in knackigen Salatblättern mit frischer Zitrone & Granatapfelsirup.",
-              imageSrc: "https://storage.googleapis.com/webild/users/user_3MZanlG94AIyna37dBtEWiw9mWS/uploaded-1796831621207-deiq7prf.png",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3MZanlG94AIyna37dBtEWiw9mWS/uploaded-1796831621207-deiq7prf.png?_wi=3",
               imageAlt: "Traditionelle Çiğ Köfte auf Salatblättern mit Zitronen und frischem Gemüse"
             },
             {

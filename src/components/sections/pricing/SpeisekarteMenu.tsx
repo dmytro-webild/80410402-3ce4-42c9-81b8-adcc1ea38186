@@ -176,7 +176,7 @@ const MENU_DATA: MenuCategory[] = [
   {
     id: "cig-koefte",
     name: "ÇİĞ KÖFTE",
-    imageSrc: "https://storage.googleapis.com/webild/users/user_3MZanlG94AIyna37dBtEWiw9mWS/uploaded-1796831621207-deiq7prf.png",
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3MZanlG94AIyna37dBtEWiw9mWS/uploaded-1796831621207-deiq7prf.png?_wi=2",
     imageAlt: "Frische traditionelle Çiğ Köfte auf Salatblättern mit Zitronenspalten und Gemüse",
     items: [
       { id: 89, name: "Dürüm", price: "6,50 €", ingredients: "Würzige Bulgur-Masse mit Kräutern & Gewürzen, gerollt im Lavaş-Fladen mit Eisbergsalat, frischer Minze, Zitrone & Granatapfelsirup." },
