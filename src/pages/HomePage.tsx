@@ -43,19 +43,19 @@ export default function HomePage() {
             {
               title: "Traditionelle Suppen",
               description: "Mercimek, İşkembe und Kelle Paça täglich frisch gekocht und warm serviert.",
-              imageSrc: "https://storage.googleapis.com/webild/users/user_3MZanlG94AIyna37dBtEWiw9mWS/uploaded-1796767959800-s562gjky.jpg",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3MZanlG94AIyna37dBtEWiw9mWS/uploaded-1796767959800-s562gjky.jpg?_wi=2",
               imageAlt: "Echte Türkische Suppenstation"
             },
             {
               title: "Feine Desserts",
               description: "Hausgemachte Törtchen mit Lotus, Pistazien, Himbeeren und edler Schokolade.",
-              imageSrc: "https://storage.googleapis.com/webild/users/user_3MZanlG94AIyna37dBtEWiw9mWS/uploaded-1796767959798-7wr6uxj5.jpg",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3MZanlG94AIyna37dBtEWiw9mWS/uploaded-1796767959798-7wr6uxj5.jpg?_wi=2",
               imageAlt: "Hausgemachte Dessert-Törtchen"
             },
             {
               title: "Çiğ Köfte & Frische",
               description: "Traditionell gewürzte Çiğ Köfte Röllchen serviert in knackigen Salatblättern mit frischer Zitrone & Granatapfelsirup.",
-              imageSrc: "https://storage.googleapis.com/webild/users/user_3MZanlG94AIyna37dBtEWiw9mWS/uploaded-1796830839115-fp9iognn.jpg",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3MZanlG94AIyna37dBtEWiw9mWS/uploaded-1796830839115-fp9iognn.jpg?_wi=2",
               imageAlt: "Traditionelle Çiğ Köfte in Salatblättern"
             },
             {
@@ -67,7 +67,7 @@ export default function HomePage() {
             {
               title: "Frisches Brot",
               description: "Täglich im eigenen Ofen frisch gebacken und warm serviert.",
-              imageSrc: "https://storage.googleapis.com/webild/users/user_3MZanlG94AIyna37dBtEWiw9mWS/uploaded-1796830839117-j32pgfiu.jpg",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3MZanlG94AIyna37dBtEWiw9mWS/uploaded-1796830839117-j32pgfiu.jpg?_wi=2",
               imageAlt: "Ofenfrisches türkisches Fladenbrot"
             }
           ]}
