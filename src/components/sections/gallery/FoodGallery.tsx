@@ -72,8 +72,8 @@ const GALLERY_ITEMS: GalleryItem[] = [
     subtitle: "Traditionelle Spezialitäten garniert mit frischer Minze, Granatapfelsirup und Zitronen",
     category: "frische",
     categoryLabel: "Ambiente & Frische",
-    imageSrc: "https://storage.googleapis.com/webild/users/user_3MZanlG94AIyna37dBtEWiw9mWS/uploaded-1796830839115-fp9iognn.jpg?_wi=1",
-    imageAlt: "Traditionelle Çiğ-Köfte-Röllchen in frischen Salatblättern",
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3MZanlG94AIyna37dBtEWiw9mWS/uploaded-1796831621207-deiq7prf.png",
+    imageAlt: "Frische traditionelle Çiğ-Köfte-Röllchen auf Salatblättern mit Zitronenspalten und Gemüse",
     badge: "Hausgemacht",
   },
 ];

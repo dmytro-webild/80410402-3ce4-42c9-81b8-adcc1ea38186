@@ -4,6 +4,7 @@ import { clsx, type ClassValue } from "clsx";
 import { twMerge } from "tailwind-merge";
 import { X, Search, Sparkles, Utensils, Phone, CalendarCheck } from "lucide-react";
 import EraTitle from "@/components/kit/EraTitle";
+import Media from "@/components/kit/Media";
 
 const cn = (...inputs: ClassValue[]) => twMerge(clsx(inputs));
 
@@ -22,6 +23,8 @@ type MenuCategory = {
   timeNote?: string;
   extraNote?: string;
   footerNote?: string;
+  imageSrc?: string;
+  imageAlt?: string;
   items: MenuItem[];
 };
 
@@ -173,6 +176,8 @@ const MENU_DATA: MenuCategory[] = [
   {
     id: "cig-koefte",
     name: "ÇİĞ KÖFTE",
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3MZanlG94AIyna37dBtEWiw9mWS/uploaded-1796831621207-deiq7prf.png",
+    imageAlt: "Frische traditionelle Çiğ Köfte auf Salatblättern mit Zitronenspalten und Gemüse",
     items: [
       { id: 89, name: "Dürüm", price: "6,50 €", ingredients: "Würzige Bulgur-Masse mit Kräutern & Gewürzen, gerollt im Lavaş-Fladen mit Eisbergsalat, frischer Minze, Zitrone & Granatapfelsirup." },
       { id: 90, name: "Sushi", price: "8,50 €", ingredients: "Çiğ-Köfte-Masse in mundgerechten Häppchen geformt, serviert auf Knacksalat mit Granatapfelsauce & Zitrone." },
@@ -219,6 +224,8 @@ const MENU_DATA: MenuCategory[] = [
   {
     id: "baeckerei",
     name: "UNSERE BÄCKEREI IM HAUS",
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3MZanlG94AIyna37dBtEWiw9mWS/uploaded-1796830839117-j32pgfiu.jpg",
+    imageAlt: "Ofenfrisches türkisches Fladenbrot (Pide) aus der eigenen Bäckerei im Haus",
     items: [
       { id: "B1", name: "Pide", subtitle: "Fladenbrot", price: "2,00 €", ingredients: "Ofenfrisches Fladenbrot aus dem eigenen Holzofen mit Sesam & Schwarzkümmel." },
       { id: "B2", name: "Somun", subtitle: "türkisches Brot", price: "2,50 €", ingredients: "Traditionelles knuspriges türkisches Steinofen-Brot." },
@@ -434,6 +441,23 @@ export default function SpeisekarteMenu({
                     )}
                   </div>
                 </div>
+
+                {/* Category Header Image Banner (if available) */}
+                {cat.imageSrc && (
+                  <div className="mb-6 overflow-hidden rounded-xl border border-amber-500/30 shadow-lg max-h-56 relative group">
+                    <Media
+                      src={cat.imageSrc}
+                      alt={cat.imageAlt || cat.name}
+                      className="w-full h-48 sm:h-56 object-cover transition-transform duration-500 group-hover:scale-105"
+                    />
+                    <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent flex items-end p-4">
+                      <span className="text-amber-100 font-semibold text-sm sm:text-base tracking-wide flex items-center gap-2 drop-shadow">
+                        <Sparkles className="w-4 h-4 text-amber-400" />
+                        {cat.imageAlt || cat.name}
+                      </span>
+                    </div>
+                  </div>
+                )}
 
                 {/* Items Grid */}
                 <div className="grid grid-cols-1 gap-4 sm:gap-5 md:grid-cols-2">
