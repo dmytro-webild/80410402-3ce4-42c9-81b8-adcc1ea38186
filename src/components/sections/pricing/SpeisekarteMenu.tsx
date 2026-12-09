@@ -224,7 +224,7 @@ const MENU_DATA: MenuCategory[] = [
   {
     id: "baeckerei",
     name: "UNSERE BÄCKEREI IM HAUS",
-    imageSrc: "https://storage.googleapis.com/webild/users/user_3MZanlG94AIyna37dBtEWiw9mWS/uploaded-1796830839117-j32pgfiu.jpg",
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3MZanlG94AIyna37dBtEWiw9mWS/uploaded-1796832018423-7b7yrmvh.jpg",
     imageAlt: "Ofenfrisches türkisches Fladenbrot (Pide) aus der eigenen Bäckerei im Haus",
     items: [
       { id: "B1", name: "Pide", subtitle: "Fladenbrot", price: "2,00 €", ingredients: "Ofenfrisches Fladenbrot aus dem eigenen Holzofen mit Sesam & Schwarzkümmel." },

@@ -62,7 +62,7 @@ const GALLERY_ITEMS: GalleryItem[] = [
     subtitle: "Knuspriges Brot direkt aus dem Steinofen zu jeder Suppe und Hauptspeise",
     category: "frische",
     categoryLabel: "Ambiente & Frische",
-    imageSrc: "https://storage.googleapis.com/webild/users/user_3MZanlG94AIyna37dBtEWiw9mWS/uploaded-1796830839117-j32pgfiu.jpg?_wi=1",
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3MZanlG94AIyna37dBtEWiw9mWS/uploaded-1796832018423-7b7yrmvh.jpg?_wi=1",
     imageAlt: "Ofenfrisches türkisches Fladenbrot aus dem Steinofen",
     badge: "Ofenfrisch",
   },
