@@ -53,6 +53,12 @@ export default function HomePage() {
               imageAlt: "Hausgemachte Dessert-Törtchen"
             },
             {
+              title: "Çiğ Köfte & Frische",
+              description: "Traditionell gewürzte Çiğ Köfte Röllchen serviert in knackigen Salatblättern mit frischer Zitrone & Granatapfelsirup.",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3MZanlG94AIyna37dBtEWiw9mWS/uploaded-1796830839115-fp9iognn.jpg",
+              imageAlt: "Traditionelle Çiğ Köfte in Salatblättern"
+            },
+            {
               title: "Gegrilltes Fleisch",
               description: "Saftiges Fleisch vom Holzkohlegrill, serviert mit Reis und frischem Salat.",
               imageSrc: "https://img.b2bpic.net/free-photo/delicious-meat-shish-kebabs-served-table_23-2147852337.jpg?_wi=2",
@@ -61,8 +67,8 @@ export default function HomePage() {
             {
               title: "Frisches Brot",
               description: "Täglich im eigenen Ofen frisch gebacken und warm serviert.",
-              imageSrc: "https://img.b2bpic.net/free-photo/pakistani-dish-arrangement-high-angle_23-2148825105.jpg",
-              imageAlt: "Ofenfrisches Fladenbrot"
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3MZanlG94AIyna37dBtEWiw9mWS/uploaded-1796830839117-j32pgfiu.jpg",
+              imageAlt: "Ofenfrisches türkisches Fladenbrot"
             }
           ]}
           imageSrc="https://storage.googleapis.com/webild/users/user_3MZanlG94AIyna37dBtEWiw9mWS/uploaded-1796767959799-ljzyd72q.jpg?_wi=3"

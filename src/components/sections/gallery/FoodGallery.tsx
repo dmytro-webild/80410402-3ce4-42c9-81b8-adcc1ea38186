@@ -62,9 +62,9 @@ const GALLERY_ITEMS: GalleryItem[] = [
     subtitle: "Knuspriges Brot direkt aus dem Steinofen zu jeder Suppe und Hauptspeise",
     category: "frische",
     categoryLabel: "Ambiente & Frische",
-    imageSrc: "https://img.b2bpic.net/free-photo/pakistani-dish-arrangement-high-angle_23-2148825105.jpg",
-    imageAlt: "Ofenfrisches Brot mit Dips und Kräutern",
-    badge: "100% Halal",
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3MZanlG94AIyna37dBtEWiw9mWS/uploaded-1796830839117-j32pgfiu.jpg",
+    imageAlt: "Ofenfrisches türkisches Fladenbrot aus dem Steinofen",
+    badge: "Ofenfrisch",
   },
   {
     id: "frische-2",
@@ -72,8 +72,8 @@ const GALLERY_ITEMS: GalleryItem[] = [
     subtitle: "Traditionelle Spezialitäten garniert mit frischer Minze, Granatapfelsirup und Zitronen",
     category: "frische",
     categoryLabel: "Ambiente & Frische",
-    imageSrc: "https://img.b2bpic.net/free-photo/top-view-salad-with-feta-cheese-cutting-board-with-olives-herbs_23-2148700463.jpg",
-    imageAlt: "Knackiger Salat mit frischen Zutaten",
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3MZanlG94AIyna37dBtEWiw9mWS/uploaded-1796830839115-fp9iognn.jpg",
+    imageAlt: "Traditionelle Çiğ-Köfte-Röllchen in frischen Salatblättern",
     badge: "Hausgemacht",
   },
 ];
