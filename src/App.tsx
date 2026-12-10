@@ -3,6 +3,8 @@ import { Routes, Route, Navigate } from 'react-router-dom'
 import { ReactLenis } from 'lenis/react'
 import { routes } from './routes'
 import Layout from './components/Layout'
+import ImpressumPage from './pages/ImpressumPage'
+import DatenschutzPage from './pages/DatenschutzPage'
 
 const pages = import.meta.glob('./pages/*.tsx')
 
@@ -231,6 +233,8 @@ function App() {
                 if (!Page) return null
                 return <Route key={route.path} path={route.path} element={<Page />} />
               })}
+              <Route path="/impressum" element={<ImpressumPage />} />
+              <Route path="/datenschutz" element={<DatenschutzPage />} />
             </Route>
             <Route path="*" element={<Navigate to="/" replace />} />
           </Routes>

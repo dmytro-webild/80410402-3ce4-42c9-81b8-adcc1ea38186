@@ -67,7 +67,7 @@ const MENU_DATA: MenuCategory[] = [
   },
   {
     id: "speisen",
-    name: "SPEISEN",
+    name: "GRILLGERICHTE & SPEISEN",
     items: [
       { id: 17, name: "Menü", price: "14,90 €", ingredients: "Tagesangebot bestehend aus Hauptgericht nach Wahl (Grill/Kebap), Beilage (Reis oder Pommes frites), frischem Gemüsesalat & Fladenbrot." },
       { id: 18, name: "Kebapteller Huhn", price: "13,00 €", ingredients: "Zartes Hühnerkebapfleisch vom Drehspieß, serviert mit Reis, knusprigen Pommes frites, frischem Salat, Brot & Knoblauchsauce." },
@@ -189,7 +189,7 @@ const MENU_DATA: MenuCategory[] = [
   },
   {
     id: "nachspeisen",
-    name: "NACHSPEISEN",
+    name: "DESSERTS",
     items: [
       { id: 94, name: "Sütlaç", subtitle: "Milchreis", price: "5,50 €", ingredients: "Traditioneller im Steinofen gebackener türkischer Milchreis mit gebräunter Kruste, Vanille & Zimt." },
       { id: 95, name: "Kuchen", subtitle: "Stück Kuchen, verschiedene Sorten", price: "5,50 €", ingredients: "Verschiedene Stücke hausgemachter Törtchen und Kuchen (Lotus, Schokolade, Himbeer, Pistazie u.a.)." },
@@ -249,7 +249,7 @@ function CategoryHeaderTitle({ title }: { title: string }) {
         <div className="flex items-center justify-center w-6 h-6 rounded-full bg-primary/15 border border-primary/30 text-primary font-bold text-xs">
           ❖
         </div>
-        <h3 className="[font-family:var(--font-heading)] text-2xl sm:text-3xl md:text-4xl font-normal uppercase tracking-[0.12em] text-foreground">
+        <h3 className="[font-family:var(--font-heading-modern)] text-2xl sm:text-3xl md:text-4xl font-normal uppercase tracking-[0.12em] text-foreground">
           {title}
         </h3>
       </div>
@@ -319,7 +319,7 @@ export default function SpeisekarteMenu({
       <div className="relative z-10 mx-auto w-[var(--container)]">
         {/* Main Title Section */}
         <div className="text-center flex flex-col items-center">
-          <EraTitle text={title} script={script} rule className="max-w-[4.05em]" />
+          <EraTitle text={title} script={script} rule className="[font-family:var(--font-heading-modern)] max-w-[4.05em]" />
           <p className="mt-4 max-w-xl text-amber-200/80 text-sm sm:text-base font-sans leading-relaxed">
             Tippen Sie auf ein Gericht für Details & Inhaltsstoffe.
           </p>

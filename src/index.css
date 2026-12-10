@@ -1,4 +1,4 @@
-@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700;800&family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap");
 @import url("https://fonts.googleapis.com/css2?family=Pinyon+Script&display=swap");
 @import "tailwindcss";
 @import "./styles/animations.css";
@@ -39,6 +39,7 @@
   --ring: var(--primary-cta);
 
   --font-heading: "Cormorant Garamond", "Bodoni 72", Didot, Georgia, serif;
+  --font-heading-modern: "Cinzel", "Cormorant Garamond", Didot, Georgia, serif;
   --font-body: "DM Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
   --font-label: "Archivo", "Helvetica Neue", Helvetica, Arial, sans-serif;
   --font-script: "Pinyon Script", "Snell Roundhand", cursive;

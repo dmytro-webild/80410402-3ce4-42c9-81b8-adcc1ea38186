@@ -9,8 +9,8 @@ type GrillHighlightBannerProps = {
 };
 
 export default function GrillHighlightBanner({
-  imageSrc = "https://img.b2bpic.net/free-photo/delicious-meat-shish-kebabs-served-table_23-2147852337.jpg",
-  imageAlt = "Saftige Grillgerichte frisch vom Holzkohlegrill",
+  imageSrc = "photo://grill-food",
+  imageAlt = "Saftige Grillgerichte frisch vom Holzkohlegrill im Ikram Restaurant",
   className,
 }: GrillHighlightBannerProps) {
   return (
