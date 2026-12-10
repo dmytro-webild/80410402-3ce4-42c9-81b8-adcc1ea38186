@@ -9,8 +9,8 @@ type GrillHighlightBannerProps = {
 };
 
 export default function GrillHighlightBanner({
-  imageSrc = "https://img.b2bpic.net/free-photo/fried-meat-with-vegetables-table_140725-4693.jpg",
-  imageAlt = "Fried meat with vegetables on the table",
+  imageSrc = "https://storage.googleapis.com/webild/users/user_3MZanlG94AIyna37dBtEWiw9mWS/uploaded-1796914662462-jvim4dtb.webp",
+  imageAlt = "Täglich frisch vom Grill",
   className,
 }: GrillHighlightBannerProps) {
   return (
