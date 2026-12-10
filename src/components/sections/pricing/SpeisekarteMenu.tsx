@@ -244,7 +244,7 @@ const MENU_DATA: MenuCategory[] = [
 
 function CategoryHeaderTitle({ title }: { title: string }) {
   return (
-    <h3 className="[font-family:var(--font-heading-modern)] text-2xl sm:text-3xl font-bold uppercase tracking-wide text-red-500">
+    <h3 className="[font-family:var(--font-heading-category)] text-2xl sm:text-3xl font-bold uppercase tracking-wide text-red-500">
       {title}
     </h3>
   );
