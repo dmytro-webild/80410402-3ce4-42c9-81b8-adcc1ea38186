@@ -95,7 +95,7 @@ export default function HomePage() {
       </div>
 
       <div id="grill-banner" data-webild-section="GrillHighlightBanner" data-webild-section-id="GrillHighlightBanner-1" data-section="grill-banner">
-        <GrillHighlightBanner imageSrc="photo://grill-food" imageAlt="Täglich frisch vom Grill – köstliche Grillgerichte jeden Tag" />
+        <GrillHighlightBanner imageSrc="https://img.b2bpic.net/free-photo/fried-meat-kebab-table_140725-9690.jpg" imageAlt="Fried meat kebab on the table" />
       </div>
 
       <div id="speisekarte" data-webild-section="SpeisekarteMenu" data-webild-section-id="SpeisekarteMenu-1" data-section="speisekarte">
