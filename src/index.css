@@ -1,5 +1,4 @@
-@import url("https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700;800&family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap");
-@import url("https://fonts.googleapis.com/css2?family=Pinyon+Script&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700;800&family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Pinyon+Script&family=Libre+Caslon+Display&family=Inter:wght@400;500;600;700&display=swap");
 @import "tailwindcss";
 @import "./styles/animations.css";
 @import "./styles/masks.css";
@@ -38,9 +37,9 @@
   --input: #2e3c37;
   --ring: var(--primary-cta);
 
-  --font-heading: "Cormorant Garamond", "Bodoni 72", Didot, Georgia, serif;
+  --font-heading: "Libre Caslon Display", "Bodoni 72", Didot, Georgia, serif;
   --font-heading-modern: "Cinzel", "Cormorant Garamond", Didot, Georgia, serif;
-  --font-body: "DM Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-body: "Inter", "Helvetica Neue", Helvetica, Arial, sans-serif;
   --font-label: "Archivo", "Helvetica Neue", Helvetica, Arial, sans-serif;
   --font-script: "Pinyon Script", "Snell Roundhand", cursive;
   --heading-weight: 400;
@@ -127,7 +126,7 @@
     margin: 0;
     background-color: var(--background);
     color: var(--foreground);
-    font-family: "DM Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-family: "Inter", "Helvetica Neue", Helvetica, Arial, sans-serif;
     font-weight: 400;
     font-stretch: 112%;
     letter-spacing: 0;
@@ -135,7 +134,7 @@
   }
 
   h1, h2, h3, h4, h5, h6 {
-    font-family: "Cormorant Garamond", "Bodoni 72", Didot, Georgia, serif;
+    font-family: "Libre Caslon Display", "Bodoni 72", Didot, Georgia, serif;
     font-weight: var(--heading-weight);
     font-stretch: 100%;
     letter-spacing: var(--heading-tracking);
