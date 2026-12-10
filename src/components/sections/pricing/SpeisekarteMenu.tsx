@@ -244,24 +244,9 @@ const MENU_DATA: MenuCategory[] = [
 
 function CategoryHeaderTitle({ title }: { title: string }) {
   return (
-    <div className="relative flex items-center gap-3.5 bg-[#121216] border border-amber-500/20 px-5 py-3 rounded-xl shadow-md overflow-hidden group">
-      {/* Vertical Accent Line */}
-      <div className="h-6 sm:h-7 w-1 rounded-full bg-gradient-to-b from-red-500 via-red-600 to-amber-500 shrink-0" />
-
-      {/* Bullet Icon */}
-      <span className="relative flex h-3 w-3 shrink-0">
-        <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-red-400 opacity-75" />
-        <span className="relative inline-flex rounded-full h-3 w-3 bg-red-500 shadow-[0_0_8px_rgba(239,68,68,0.9)]" />
-      </span>
-
-      {/* Category Heading Title */}
-      <h3 className="[font-family:var(--font-heading-modern)] text-2xl sm:text-3xl md:text-4xl font-bold uppercase tracking-[0.08em] text-red-500">
-        {title}
-      </h3>
-
-      {/* Bottom Accent Line */}
-      <div className="absolute bottom-0 left-0 right-0 h-[2px] bg-gradient-to-r from-red-500/80 via-amber-500/40 to-transparent" />
-    </div>
+    <h3 className="[font-family:var(--font-heading-modern)] text-2xl sm:text-3xl font-bold uppercase tracking-wide text-red-500">
+      {title}
+    </h3>
   );
 }
 
