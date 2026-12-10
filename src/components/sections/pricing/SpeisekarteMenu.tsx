@@ -177,8 +177,6 @@ const MENU_DATA: MenuCategory[] = [
   {
     id: "cig-koefte",
     name: "ÇİĞ KÖFTE",
-    imageSrc: "https://storage.googleapis.com/webild/users/user_3MZanlG94AIyna37dBtEWiw9mWS/uploaded-1796831621207-deiq7prf.png?_wi=2",
-    imageAlt: "Frische traditionelle Çiğ Köfte auf Salatblättern mit Zitronenspalten und Gemüse",
     items: [
       { id: 89, name: "Dürüm", price: "6,50 €", ingredients: "Würzige Bulgur-Masse mit Kräutern & Gewürzen, gerollt im Lavaş-Fladen mit Eisbergsalat, frischer Minze, Zitrone & Granatapfelsirup." },
       { id: 90, name: "Sushi", price: "8,50 €", ingredients: "Çiğ-Köfte-Masse in mundgerechten Häppchen geformt, serviert auf Knacksalat mit Granatapfelsauce & Zitrone." },
@@ -225,8 +223,6 @@ const MENU_DATA: MenuCategory[] = [
   {
     id: "baeckerei",
     name: "UNSERE BÄCKEREI IM HAUS",
-    imageSrc: "https://storage.googleapis.com/webild/users/user_3MZanlG94AIyna37dBtEWiw9mWS/uploaded-1796832018423-7b7yrmvh.jpg",
-    imageAlt: "Ofenfrisches türkisches Fladenbrot (Pide) aus der eigenen Bäckerei im Haus",
     items: [
       { id: "B1", name: "Pide", subtitle: "Fladenbrot", price: "2,00 €", ingredients: "Ofenfrisches Fladenbrot aus dem eigenen Holzofen mit Sesam & Schwarzkümmel." },
       { id: "B2", name: "Somun", subtitle: "türkisches Brot", price: "2,50 €", ingredients: "Traditionelles knuspriges türkisches Steinofen-Brot." },
@@ -244,9 +240,13 @@ const MENU_DATA: MenuCategory[] = [
 
 function CategoryHeaderTitle({ title }: { title: string }) {
   return (
-    <h3 className="[font-family:var(--font-heading-category)] text-2xl sm:text-3xl font-bold uppercase tracking-wide text-red-500">
-      {title}
-    </h3>
+    <div className="relative inline-flex items-center justify-center gap-3.5 px-7 py-2.5 sm:px-9 sm:py-3 rounded-full bg-gradient-to-r from-[#800000] via-[#c80000] to-[#800000] border border-red-500/40 shadow-[0_0_28px_rgba(220,38,38,0.85),0_0_14px_rgba(239,68,68,0.6)] my-1 max-w-full">
+      <span className="w-2.5 h-2.5 sm:w-3 sm:h-3 rounded-full bg-amber-400 shadow-[0_0_8px_#f59e0b] shrink-0" />
+      <h3 className="[font-family:var(--font-heading-category)] text-base sm:text-xl md:text-2xl font-bold uppercase tracking-widest text-white text-center drop-shadow-[0_2px_4px_rgba(0,0,0,0.8)] leading-tight">
+        {title}
+      </h3>
+      <span className="w-2.5 h-2.5 sm:w-3 sm:h-3 rounded-full bg-amber-400 shadow-[0_0_8px_#f59e0b] shrink-0" />
+    </div>
   );
 }
 
@@ -395,22 +395,24 @@ export default function SpeisekarteMenu({
           ) : (
             filteredCategories.map((cat) => (
               <div key={cat.id} className="scroll-mt-24" id={`cat-${cat.id}`}>
-                {/* Category Header with Modern Elegant Title */}
-                <div className="mb-6 flex flex-col items-start sm:flex-row sm:items-center justify-between border-b border-amber-500/20 pb-4 gap-3">
+                {/* Category Header with Red Glowing Title Badge */}
+                <div className="mb-8 flex flex-col items-center justify-center text-center gap-3 border-b border-amber-500/10 pb-6">
                   <CategoryHeaderTitle title={cat.name} />
 
-                  <div className="flex flex-wrap items-center gap-2">
-                    {cat.timeNote && (
-                      <span className="text-xs font-semibold uppercase tracking-wider text-amber-300 border border-amber-500/30 bg-amber-500/10 px-3 py-1 rounded-full flex items-center gap-1">
-                        ⏰ {cat.timeNote}
-                      </span>
-                    )}
-                    {cat.extraNote && (
-                      <span className="text-xs font-semibold uppercase tracking-wider text-amber-300 border border-amber-500/30 bg-amber-500/10 px-3 py-1 rounded-full flex items-center gap-1">
-                        💡 {cat.extraNote}
-                      </span>
-                    )}
-                  </div>
+                  {(cat.timeNote || cat.extraNote) && (
+                    <div className="flex flex-wrap items-center justify-center gap-2 mt-1">
+                      {cat.timeNote && (
+                        <span className="text-xs font-semibold uppercase tracking-wider text-amber-300 border border-amber-500/30 bg-amber-500/10 px-3 py-1 rounded-full flex items-center gap-1">
+                          ⏰ {cat.timeNote}
+                        </span>
+                      )}
+                      {cat.extraNote && (
+                        <span className="text-xs font-semibold uppercase tracking-wider text-amber-300 border border-amber-500/30 bg-amber-500/10 px-3 py-1 rounded-full flex items-center gap-1">
+                          💡 {cat.extraNote}
+                        </span>
+                      )}
+                    </div>
+                  )}
                 </div>
 
                 {/* Category Header Image Banner (if available) */}
