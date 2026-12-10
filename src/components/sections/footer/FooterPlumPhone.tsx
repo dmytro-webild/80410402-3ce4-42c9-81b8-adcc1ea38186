@@ -1,4 +1,5 @@
 import { motion, useReducedMotion } from "motion/react";
+import { Link } from "react-router-dom";
 import { clsx, type ClassValue } from "clsx";
 import { twMerge } from "tailwind-merge";
 
@@ -84,11 +85,17 @@ const FooterPlumPhone = ({
               {columns.map((column, index) => (
                 <nav key={index} aria-label={column.title} className="flex min-w-0 flex-col gap-3">
                   <p className="text-[length:var(--text-label)] uppercase tracking-[var(--label-tracking)] opacity-60">{column.title}</p>
-                  {column.links.map((link, linkIndex) => (
-                    <a key={linkIndex} href={link.href} className="text-[length:var(--text-label)] uppercase tracking-[var(--label-tracking)] [overflow-wrap:anywhere]">
-                      {link.text}
-                    </a>
-                  ))}
+                  {column.links.map((link, linkIndex) => 
+                    link.href.startsWith("/") ? (
+                      <Link key={linkIndex} to={link.href} className="text-[length:var(--text-label)] uppercase tracking-[var(--label-tracking)] [overflow-wrap:anywhere] hover:text-amber-400 transition-colors">
+                        {link.text}
+                      </Link>
+                    ) : (
+                      <a key={linkIndex} href={link.href} className="text-[length:var(--text-label)] uppercase tracking-[var(--label-tracking)] [overflow-wrap:anywhere] hover:text-amber-400 transition-colors">
+                        {link.text}
+                      </a>
+                    )
+                  )}
                 </nav>
               ))}
             </div>

@@ -2,6 +2,7 @@ import HeroArchPoster from "@/components/sections/hero/HeroArchPoster";
 import ServicesNightList from "@/components/sections/features/ServicesNightList";
 import StatementPlusConcept from "@/components/sections/statement/StatementPlusConcept";
 import SpeisekarteMenu from "@/components/sections/pricing/SpeisekarteMenu";
+import GrossbestellungenCatering from "@/components/sections/catering/GrossbestellungenCatering";
 import FoodGallery from "@/components/sections/gallery/FoodGallery";
 import TestimonialPhotoQuote from "@/components/sections/testimonial/TestimonialPhotoQuote";
 import FaqPlusAccordion from "@/components/sections/faq/FaqPlusAccordion";
@@ -93,6 +94,10 @@ export default function HomePage() {
           title="UNSERE SPEISEKARTE"
           script="genuss"
         />
+      </div>
+
+      <div id="catering" data-webild-section="GrossbestellungenCatering" data-webild-section-id="GrossbestellungenCatering-1" data-section="catering">
+        <GrossbestellungenCatering phone="0660 188 1440" />
       </div>
 
       <div id="food-gallery" data-webild-section="FoodGallery" data-webild-section-id="FoodGallery-1" data-section="food-gallery">

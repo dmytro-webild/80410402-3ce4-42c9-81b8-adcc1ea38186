@@ -35,6 +35,10 @@ export default function Layout() {
                   href: "#speisekarte"
                 },
                 {
+                  text: "Großbestellungen & Catering",
+                  href: "#catering"
+                },
+                {
                   text: "Galerie & Speisen",
                   href: "#food-gallery"
                 },
@@ -70,11 +74,11 @@ export default function Layout() {
               links: [
                 {
                   text: "Impressum",
-                  href: "#"
+                  href: "/impressum"
                 },
                 {
                   text: "Datenschutz",
-                  href: "#"
+                  href: "/datenschutz"
                 }
               ]
             }

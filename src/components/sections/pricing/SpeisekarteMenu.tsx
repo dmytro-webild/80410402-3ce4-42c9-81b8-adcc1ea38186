@@ -1,10 +1,11 @@
-import { useState, useId } from "react";
+import { useState } from "react";
 import { motion, AnimatePresence } from "motion/react";
 import { clsx, type ClassValue } from "clsx";
 import { twMerge } from "tailwind-merge";
 import { X, Search, Sparkles, Utensils, Phone, CalendarCheck } from "lucide-react";
 import EraTitle from "@/components/kit/EraTitle";
 import Media from "@/components/kit/Media";
+import GrillHighlightBanner from "@/components/sections/features/GrillHighlightBanner";
 
 const cn = (...inputs: ClassValue[]) => twMerge(clsx(inputs));
 
@@ -241,43 +242,18 @@ const MENU_DATA: MenuCategory[] = [
   },
 ];
 
-function RedBrushstrokeTitle({ title }: { title: string }) {
-  const titleId = useId();
-
+function CategoryHeaderTitle({ title }: { title: string }) {
   return (
-    <div className="relative inline-flex items-center justify-center my-3 py-2 px-6 sm:px-8 group">
-      {/* Dynamic Red Brushstroke SVG Background */}
-      <svg
-        className="absolute inset-0 w-full h-full text-red-700 pointer-events-none drop-shadow-[0_4px_16px_rgba(185,28,28,0.7)] transition-transform duration-300 group-hover:scale-105"
-        viewBox="0 0 340 68"
-        preserveAspectRatio="none"
-        aria-hidden="true"
-      >
-        <defs>
-          <linearGradient id={titleId} x1="0%" y1="0%" x2="100%" y2="0%">
-            <stop offset="0%" stopColor="#991b1b" />
-            <stop offset="50%" stopColor="#dc2626" />
-            <stop offset="100%" stopColor="#7f1d1d" />
-          </linearGradient>
-        </defs>
-        <path
-          d="M6,20 C45,6 95,12 170,8 C245,4 290,12 332,18 C338,36 328,54 318,58 C265,63 190,58 140,61 C75,64 30,57 8,52 C2,36 10,26 6,20 Z"
-          fill={`url(#${titleId})`}
-        />
-        <path
-          d="M16,24 C70,14 130,18 195,15 C260,12 295,20 314,24 C320,40 308,50 300,53 C245,56 185,53 130,55 C70,57 35,52 18,46 Z"
-          fill="#b91c1c"
-          opacity="0.8"
-        />
-      </svg>
-      {/* Title Content with Gold Accents */}
-      <div className="relative z-10 flex items-center gap-2.5 sm:gap-3">
-        <span className="h-2 w-2 rounded-full bg-amber-400 shadow-[0_0_8px_#f59e0b]" />
-        <h3 className="font-[family-name:var(--font-heading)] text-xl sm:text-2xl md:text-3xl font-bold uppercase tracking-widest text-amber-100 drop-shadow-[0_2px_4px_rgba(0,0,0,0.95)]">
+    <div className="relative inline-flex items-center gap-3.5 my-2 py-2 px-5 sm:px-7 rounded-xl bg-card border border-border/70 shadow-md group">
+      <div className="flex items-center gap-3">
+        <div className="flex items-center justify-center w-6 h-6 rounded-full bg-primary/15 border border-primary/30 text-primary font-bold text-xs">
+          ❖
+        </div>
+        <h3 className="[font-family:var(--font-heading)] text-2xl sm:text-3xl md:text-4xl font-normal uppercase tracking-[0.12em] text-foreground">
           {title}
         </h3>
-        <span className="h-2 w-2 rounded-full bg-amber-400 shadow-[0_0_8px_#f59e0b]" />
       </div>
+      <div className="hidden sm:block h-px w-12 bg-primary/40 ml-1" />
     </div>
   );
 }
@@ -404,6 +380,9 @@ export default function SpeisekarteMenu({
           </div>
         </div>
 
+        {/* Highlighted Daily Fresh Grill Notice */}
+        <GrillHighlightBanner className="mt-8 mb-4" />
+
         {/* Menu Categories List */}
         <div className="mt-12 space-y-16">
           {filteredCategories.length === 0 ? (
@@ -424,9 +403,9 @@ export default function SpeisekarteMenu({
           ) : (
             filteredCategories.map((cat) => (
               <div key={cat.id} className="scroll-mt-24" id={`cat-${cat.id}`}>
-                {/* Category Header with Red Brushstroke Title */}
+                {/* Category Header with Modern Elegant Title */}
                 <div className="mb-6 flex flex-col items-center sm:flex-row sm:items-baseline justify-between border-b border-amber-500/20 pb-4 gap-3">
-                  <RedBrushstrokeTitle title={cat.name} />
+                  <CategoryHeaderTitle title={cat.name} />
 
                   <div className="flex flex-wrap items-center gap-2">
                     {cat.timeNote && (
