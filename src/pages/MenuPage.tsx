@@ -10,7 +10,7 @@ export default function MenuPage() {
           <span className="text-amber-400 text-xs sm:text-sm font-semibold tracking-widest uppercase mb-2 block">
             Ikram Restaurant Perg
           </span>
-          <h1 className="font-[family-name:var(--font-heading)] text-3xl sm:text-5xl font-extrabold uppercase text-amber-100 tracking-wide">
+          <h1 className="font-[family-name:var(--font-heading-modern)] text-3xl sm:text-5xl font-extrabold uppercase text-amber-100 tracking-wide">
             Speisekarte &amp; Hausbäckerei
           </h1>
           <p className="mt-4 max-w-2xl mx-auto text-amber-200/80 text-sm sm:text-base leading-relaxed">
