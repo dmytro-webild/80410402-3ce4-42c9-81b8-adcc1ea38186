@@ -1,6 +1,7 @@
 import { Outlet } from "react-router-dom";
 import NavbarSealCorner from "@/components/navbars/NavbarSealCorner";
 import FooterPlumPhone from "@/components/sections/footer/FooterPlumPhone";
+import CookieBanner from "@/components/ui/CookieBanner";
 
 export default function Layout() {
   return (
@@ -77,8 +78,16 @@ export default function Layout() {
                   href: "/impressum"
                 },
                 {
-                  text: "Datenschutz",
+                  text: "Datenschutzerklärung",
                   href: "/datenschutz"
+                },
+                {
+                  text: "Cookie-Einstellungen",
+                  href: "#cookie-settings"
+                },
+                {
+                  text: "Kontakt",
+                  href: "#contact-plum-form"
                 }
               ]
             }
@@ -87,6 +96,7 @@ export default function Layout() {
           toTopText="Nach oben"
         />
       </footer>
+      <CookieBanner />
     </div>
   );
 }

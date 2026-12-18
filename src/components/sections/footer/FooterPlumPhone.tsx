@@ -86,7 +86,16 @@ const FooterPlumPhone = ({
                 <nav key={index} aria-label={column.title} className="flex min-w-0 flex-col gap-3">
                   <p className="text-[length:var(--text-label)] uppercase tracking-[var(--label-tracking)] opacity-60">{column.title}</p>
                   {column.links.map((link, linkIndex) => 
-                    link.href.startsWith("/") ? (
+                    link.href === "#cookie-settings" ? (
+                      <button
+                        key={linkIndex}
+                        type="button"
+                        onClick={() => window.dispatchEvent(new CustomEvent("open-cookie-settings"))}
+                        className="text-left text-[length:var(--text-label)] uppercase tracking-[var(--label-tracking)] [overflow-wrap:anywhere] hover:text-amber-400 transition-colors"
+                      >
+                        {link.text}
+                      </button>
+                    ) : link.href.startsWith("/") ? (
                       <Link key={linkIndex} to={link.href} className="text-[length:var(--text-label)] uppercase tracking-[var(--label-tracking)] [overflow-wrap:anywhere] hover:text-amber-400 transition-colors">
                         {link.text}
                       </Link>
