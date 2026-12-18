@@ -3,6 +3,8 @@
 import { useId, useRef, useState } from "react";
 import { AnimatePresence, motion, useReducedMotion, useScroll, useTransform } from "motion/react";
 import useMenuDialog from "@/components/kit/useMenuDialog";
+import { QrCode } from "lucide-react";
+import QRCodeModal from "@/components/ui/QRCodeModal";
 
 type NavItem = { name: string; href: string };
 
@@ -27,6 +29,7 @@ const NavbarSealCorner = ({
 }: NavbarSealCornerProps) => {
   const reduce = useReducedMotion();
   const [open, setOpen] = useState(false);
+  const [qrOpen, setQrOpen] = useState(false);
   const panelRef = useRef<HTMLDivElement>(null);
   const ringId = useId();
   const { scrollYProgress } = useScroll();
@@ -63,6 +66,14 @@ const NavbarSealCorner = ({
         </a>
 
         <div className="pointer-events-auto absolute right-[var(--gutter)] top-[clamp(1rem,3vh,1.75rem)] flex h-[4.5rem] items-center gap-[0.75rem]">
+          <button
+            type="button"
+            onClick={() => setQrOpen(true)}
+            className="flex h-[2.75rem] items-center gap-1.5 whitespace-nowrap rounded-full border border-current px-[1.25rem] text-[length:var(--text-label)] font-semibold uppercase tracking-[var(--label-tracking)] transition-opacity duration-300 hover:opacity-70"
+          >
+            <QrCode className="size-4 shrink-0" />
+            <span>QR-Code Speisekarte</span>
+          </button>
           {cta && (
             <a href={cta.href} className="flex h-[2.75rem] items-center whitespace-nowrap rounded-full border border-current px-[1.25rem] text-[length:var(--text-label)] font-semibold uppercase tracking-[var(--label-tracking)] transition-opacity duration-300 hover:opacity-70">
               {cta.text}
@@ -138,6 +149,8 @@ const NavbarSealCorner = ({
           </motion.div>
         )}
       </AnimatePresence>
+
+      <QRCodeModal isOpen={qrOpen} onClose={() => setQrOpen(false)} />
     </>
   );
 };
