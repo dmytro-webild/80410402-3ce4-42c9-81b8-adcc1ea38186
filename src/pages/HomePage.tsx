@@ -8,10 +8,17 @@ import FoodGallery from "@/components/sections/gallery/FoodGallery";
 import TestimonialPhotoQuote from "@/components/sections/testimonial/TestimonialPhotoQuote";
 import FaqPlusAccordion from "@/components/sections/faq/FaqPlusAccordion";
 import ContactPlumForm from "@/components/sections/contact/ContactPlumForm";
+import SEO from "@/components/SEO";
 
 export default function HomePage() {
   return (
     <>
+      <SEO
+        title="IKRAM RESTAURANT Perg | Restaurant Perg & Essen bestellen"
+        description="IKRAM RESTAURANT in Perg (Naarner Straße 74). Holzkohle Grill, Pide, Kebap, Pizza & hausgemachtes Fladenbrot. Jetzt im IKRAM Restaurant Perg genießen oder Essen bestellen!"
+        keywords="Ikram Restaurant Perg, Restaurant Perg, Essen bestellen Perg, Kebab Perg, Türkisches Restaurant Perg, Pizza Perg, Naarner Straße 74 Perg"
+        canonicalPath="/"
+      />
       <div id="hero" data-webild-section="HeroArchPoster" data-webild-section-id="HeroArchPoster-1" data-section="hero" className="contents" data-scene>
         <HeroArchPoster
           title="IKRAM RESTAURANT"
