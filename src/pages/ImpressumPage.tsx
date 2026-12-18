@@ -1,9 +1,15 @@
 import { Link } from "react-router-dom";
 import { MapPin, Phone, ShieldCheck, Scale, FileText, UserCheck, Building } from "lucide-react";
+import SEO from "@/components/SEO";
 
 export default function ImpressumPage() {
   return (
     <div className="relative bg-background text-foreground min-h-screen pt-28 pb-20">
+      <SEO
+        title="Impressum | IKRAM RESTAURANT Perg"
+        description="Impressum und gesetzliche Offenlegung des IKRAM RESTAURANT in Perg (Mehmet Sabak, Naarner Straße 74, 4320 Perg)."
+        canonicalPath="/impressum"
+      />
       <div className="mx-auto w-[var(--container)] px-4 max-w-4xl">
         {/* Page Header */}
         <div className="border-b border-border/40 pb-8 mb-10 text-center sm:text-left">

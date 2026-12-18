@@ -1,9 +1,16 @@
 import SpeisekarteMenu from "@/components/sections/pricing/SpeisekarteMenu";
 import FoodGallery from "@/components/sections/gallery/FoodGallery";
+import SEO from "@/components/SEO";
 
 export default function MenuPage() {
   return (
     <div className="relative bg-background text-foreground min-h-screen">
+      <SEO
+        title="Speisekarte & Hausbäckerei | IKRAM RESTAURANT Perg - Essen bestellen Perg"
+        description="Entdecken Sie die Speisekarte vom IKRAM RESTAURANT in Perg: Holzkohle Grill, Kebap, Pide, Pizza & Hausbäckerei. Jetzt Speisekarte ansehen & Essen bestellen in Perg!"
+        keywords="Speisekarte Ikram Restaurant Perg, Essen bestellen Perg, Restaurant Perg Speisekarte, Kebap Perg, Pizza Perg, Pide Perg"
+        canonicalPath="/speisekarte"
+      />
       {/* Page Header */}
       <section className="relative bg-[#09090b] text-foreground pt-32 pb-16 border-b border-amber-500/20 text-center">
         <div className="mx-auto w-[var(--container)] px-4">

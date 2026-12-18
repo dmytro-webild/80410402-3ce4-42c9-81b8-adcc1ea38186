@@ -1,9 +1,15 @@
 import { Link } from "react-router-dom";
 import { Shield, Lock, Eye, Mail, Server, Cookie, Globe } from "lucide-react";
+import SEO from "@/components/SEO";
 
 export default function DatenschutzPage() {
   return (
     <div className="relative bg-background text-foreground min-h-screen pt-28 pb-20">
+      <SEO
+        title="Datenschutzerklärung | IKRAM RESTAURANT Perg"
+        description="Datenschutzerklärung des IKRAM RESTAURANT in Perg gemäß DSGVO und österreichischem Datenschutzrecht."
+        canonicalPath="/datenschutz"
+      />
       <div className="mx-auto w-[var(--container)] px-4 max-w-4xl">
         {/* Page Header */}
         <div className="border-b border-border/40 pb-8 mb-10 text-center sm:text-left">
