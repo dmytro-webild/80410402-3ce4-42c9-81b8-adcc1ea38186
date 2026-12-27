@@ -202,7 +202,7 @@ const MENU_DATA: MenuCategory[] = [
     id: "getraenke",
     name: "GETRÄNKE",
     items: [
-      { id: 101, name: "Doseng Getränke", subtitle: "0,33 l", price: "2,50 €", ingredients: "Eiskalte Softdrink-Dose (0,33 l) nach Wahl: Coca-Cola, Fanta, Sprite, Mezzo Mix u.a. Details auf Anfrage." },
+      { id: 101, name: "Dosen Getränke", subtitle: "0,33 l", price: "2,50 €", ingredients: "Eiskalte Softdrink-Dose (0,33 l) nach Wahl: Coca-Cola, Fanta, Sprite, Mezzo Mix u.a. Details auf Anfrage." },
       { id: 102, name: "PET Flaschen", subtitle: "0,50 l", price: "2,80 €", ingredients: "Gekühlte Softdrink-Flasche (0,50 l) nach Wahl. Details & Auskunft auf Anfrage." },
       { id: 103, name: "Mineralwasser", subtitle: "0,50 l", price: "2,00 €", ingredients: "Erfrischendes Mineralwasser (0,50 l Flasche), wahlweise prickelnd oder still." },
       { id: 104, name: "Red Bull", subtitle: "0,25 l", price: "3,00 €", ingredients: "Belebender Red Bull Energy Drink (0,25 l Dose)." },
